@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Student Profile</string>
+    <string name="title_activity_main">Student Profile</string>
+    <string name="package_name">com.studentprofile.app</string>
+    <string name="custom_url_scheme">com.studentprofile.app</string>
+</resources>

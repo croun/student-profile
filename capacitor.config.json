@@ -1,0 +1,9 @@
+{
+    "appId": "com.studentprofile.app",
+    "appName": "Student Profile",
+    "webDir": "dist",
+    "server": {
+        "androidScheme": "http",
+        "cleartext": true
+    }
+}

@@ -1,4 +1,9 @@
 const TOKEN_STORAGE_KEY = 'student_profile_token';
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || '/api/v1').replace(/\/+$/, '');
+
+export function getApiBaseUrl() {
+    return API_BASE_URL;
+}
 
 export function getStoredToken() {
     return window.localStorage.getItem(TOKEN_STORAGE_KEY);
@@ -21,7 +26,7 @@ async function request(path, options = {}) {
         ...(options.headers || {}),
     };
 
-    const response = await fetch(`/api/v1${path}`, {
+    const response = await fetch(`${API_BASE_URL}${path}`, {
         ...options,
         headers,
         body: options.body !== undefined ? JSON.stringify(options.body) : undefined,

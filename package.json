@@ -4,9 +4,12 @@
     "type": "module",
     "scripts": {
         "build": "vite build",
+        "build:mobile": "vite build --config vite.mobile.config.js",
+        "cap:sync": "npm run build:mobile && npx cap sync android",
         "dev": "vite"
     },
     "devDependencies": {
+        "@capacitor/cli": "^9.2.0",
         "@tailwindcss/vite": "^4.0.0",
         "@vitejs/plugin-react": "^6.3.1",
         "concurrently": "^10.0.3",
@@ -18,6 +21,8 @@
         "@laravel/multiplex": "^0.4.1"
     },
     "dependencies": {
+        "@capacitor/android": "^9.2.0",
+        "@capacitor/core": "^9.2.0",
         "lucide-react": "^1.94.0",
         "react": "^19.3.1",
         "react-dom": "^19.3.1"
